@@ -1,5 +1,9 @@
 # Minimum Spanning Tree Blitz: Fastest Solver Wins
 
+[![make.fun bounty](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+[![make.fun rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/sunjiali/makefun-mst-blitz/rank.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/sunjiali/makefun-mst-blitz/reward.svg)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
+
 [![make.fun bounty](https://img.shields.io/badge/make.fun-u--hamsyh--minimum--spanning--tree--blitz--fastest--solver--0ebf78fa-blue)](https://make.fun/bounty/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa)
 [![repo](https://img.shields.io/badge/github-sunjiali%2Fmakefun--mst--blitz-black)](https://github.com/sunjiali/makefun-mst-blitz)
 [![language](https://img.shields.io/badge/python-3.13%20stdlib%20only-yellow)](#approach)
@@ -44,6 +48,9 @@ lists, and dense graphs finish sooner via sort plus a short scan than by
 building a matrix.
 
 ## Verification
+
+Quick smoke test: feeding a 3-vertex triangle with edge weights 1, 2 and
+3 on standard input prints `3`.
 
 Checked against the kit's public examples (including the 17,600-vertex /
 50,600-edge practice case) and against an independent reference Kruskal

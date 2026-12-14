@@ -41,7 +41,7 @@ _TRANSLATE = bytes.maketrans(b" \n", b",,")
 
 
 def _parse_ints(data):
-    """All integers in *data* as a list, fastest route first."""
+    """Return every integer in *data* as a list, fastest route first."""
     try:
         from json import loads
 
